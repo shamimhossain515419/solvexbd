@@ -254,7 +254,7 @@ const ClientSection = () => {
         </div>
 
         {/* Testimonials Carousel */}
-        <div className="mb-16">
+        <div className="mb-16   hidden md:block">
           <div className="bg-gradient-to-r from-blue-600 to-teal-500 rounded-2xl p-8 md:p-12 text-white">
             <div className="max-w-4xl mx-auto">
               <div className="flex items-center justify-between mb-8">
