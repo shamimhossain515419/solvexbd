@@ -6,7 +6,7 @@ import Header from "@/components/Header/Header";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "CodeBdTech | Premier Software Development Agency in Bangladesh",
+  title: "SolvexBD | Premier Software Development Agency in Bangladesh",
   description: "Leading Bangladeshi software development company specializing in web applications, mobile apps, and custom software solutions",
 };
 
@@ -19,7 +19,7 @@ export default function RootLayout({
     <html lang="en">
       <body className={inter.className}>
         <Header />
-        <main className="pt-20">{children}</main>
+        <main className="">{children}</main>
       </body>
     </html>
   );
